@@ -1,0 +1,21 @@
+{
+  "key_id": "K44",
+  "generation": 1,
+  "salt": "a297bfa1ecda068c01eee9ccde86fbe9",
+  "owner_name": "mtt",
+  "owner_uid": "79673627-51de-4666-8997-2c2ef3517881",
+  "base_fp": "02a185e24d73",
+  "server_repo": "lixinyu-husn/cloud-open-26",
+  "envelope": "keys/K44-gen1.enc",
+  "cron": "43 */2 * * *",
+  "concurrency_group": "eternal-K44",
+  "triad_group": "T15",
+  "triad_role": "B",
+  "peers": [
+    "K43",
+    "K45",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "pending_relogin"
+}

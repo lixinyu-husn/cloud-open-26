@@ -1,0 +1,27 @@
+{
+  "id": "m2-031",
+  "status": "ok",
+  "started_at": "2026-12-30T12:52:50+00:00",
+  "finished_at": "2026-12-30T12:53:06+00:00",
+  "duration_sec": 16.07,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "CC_SHARD.jsonl.gz",
+      "bytes": 96150181
+    },
+    {
+      "path": "job.py",
+      "bytes": 1277
+    }
+  ],
+  "stdout_tail": "SHARD_DONE CC-MAIN-2019-35 1206215\n",
+  "exit_code": 0
+}
